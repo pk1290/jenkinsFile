@@ -1,0 +1,7 @@
+pipeline {
+	stages('Build'){
+		stages {
+			sh 'echo “hello, Jenkins”'
+        }
+    }
+}   
